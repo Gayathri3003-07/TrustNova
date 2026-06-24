@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <title>TrustNova – AI-Powered Fraud Detection & Secure Banking Platform</title>
+    <meta name="description" content="Protecting digital payments with predictive analytics, behavioral monitoring, and real-time AI intelligence. TrustNova intercepting fraud in milliseconds.">
+    <meta name="keywords" content="fintech, cybersecurity, AI fraud detection, secure banking, transaction security, biometric authentication, risk prediction">
+    
+    <!-- Open Graph Metadata -->
+    <meta property="og:title" content="TrustNova - AI-Powered Secure Transactions">
+    <meta property="og:description" content="Enterprise-grade financial threat prevention utilizing neural networks and predictive behavioral models.">
+    <meta property="og:type" content="website">
+    
+    <!-- Fonts and Icons -->
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Glowing Interactive Background -->
+    <canvas id="bg-canvas"></canvas>
+    <!-- Navigation Header -->
+    <header>
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <div class="logo-icon"></div>
+                <div class="logo-text">Trust<span>Nova</span></div>
+            </a>
+            
+            <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#" class="active">Home</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#dashboard">Dashboard</a></li>
+                <li><a href="#analytics">Analytics</a></li>
+                <li><a href="#ai-assistant">AI Chat</a></li>
+                <li><a href="#investor">Investor</a></li>
+                <li><a href="#team">Team</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            
+            <a href="#dashboard" class="nav-cta">Explore App</a>
+        </div>
+    </header>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-video-container">
+            <video autoplay muted loop playsinline id="hero-video">
+                <source src="assets/hero.mp4" type="video/mp4">
+                <!-- High-quality technology background video stream fallback -->
+                <source src="https://player.vimeo.com/external/371433846.sd.mp4?s=236da2f3c054ba207d1c3e97061d3112b3e85e46&profile_id=165&oauth2_token_id=57447761" type="video/mp4">
+            </video>
+            <div class="hero-video-overlay"></div>
+        </div>
+        
+        <div class="hero-content">
+            <h1 class="reveal"><span class="text-neon">TrustNova</span> – AI-Powered Fraud Detection & Secure Transactions</h1>
+            <p class="reveal">Protecting Digital Payments with Predictive Analytics, Behavioral Monitoring and Real-Time AI Intelligence.</p>
+            
+            <div class="hero-ctas reveal">
+                <a href="#dashboard" class="btn btn-primary">Explore Dashboard <i class="bx bx-right-arrow-alt" style="margin-left: 5px;"></i></a>
+                <a href="#ai-assistant" class="btn btn-secondary"><i class="bx bx-play-circle" style="margin-right: 5px; font-size: 1.25rem;"></i> Watch Demo</a>
+            </div>
+            
+            <!-- Trust Badges -->
+            <div class="trust-badges reveal">
+                <div class="badge-card glass-panel">
+                    <h3 class="counter-val" data-target="99.8">0</h3>
+                    <p>Detection Accuracy</p>
+                </div>
+                <div class="badge-card glass-panel">
+                    <h3 style="font-family: var(--font-header);">Real-Time</h3>
+                    <p>Fraud Monitoring</p>
+                </div>
+                <div class="badge-card glass-panel">
+                    <h3 style="font-family: var(--font-header);">AI-Risk</h3>
+                    <p>Prediction Engine</p>
+                </div>
+                <div class="badge-card glass-panel">
+                    <h3 style="font-family: var(--font-header);">Secure</h3>
+                    <p>Banking APIs</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Features Section -->
+    <section id="features" class="section">
+        <div class="section-header reveal">
+            <span class="section-tag">Core Features</span>
+            <h2 class="section-title">Institutional Financial Defenses</h2>
+            <p class="section-desc">Harnessing advanced artificial neural networks to shield transactional ecosystems from sophisticated fraud vectors.</p>
+        </div>
+        
+        <div class="features-grid">
+            <!-- Card 1 -->
+            <div class="feature-card glass-panel reveal">
+                <div class="feature-icon-wrapper">
+                    <i class="bx bx-shield-quarter"></i>
+                </div>
+                <h3>Real-Time Fraud Detection</h3>
+                <p>Intercepts suspect activities at authorization point. Evaluates and scores data variables in less than 20 milliseconds.</p>
+            </div>
+            <!-- Card 2 -->
+            <div class="feature-card glass-panel reveal">
+                <div class="feature-icon-wrapper">
+                    <i class="bx bx-analyse"></i>
+                </div>
+                <h3>Behavioral Analysis</h3>
+                <p>Constructs unique transactional finger-prints per user. Detects device hijacking and abnormal velocity changes.</p>
+            </div>
+            <!-- Card 3 -->
+            <div class="feature-card glass-panel reveal">
+                <div class="feature-icon-wrapper">
+                    <i class="bx bx-line-chart"></i>
+                </div>
+                <h3>Predictive Risk Scoring</h3>
+                <p>Combines machine learning with network graphs to assign dynamic risk ratings to every outbound request.</p>
+            </div>
+            <!-- Card 4 -->
+            <div class="feature-card glass-panel reveal">
+                <div class="feature-icon-wrapper">
+                    <i class="bx bx-wallet"></i>
+                </div>
+                <h3>Secure Money Transfer</h3>
+                <p>Tokenized payload structures safeguard transactions from man-in-the-middle exploits and intercept risks.</p>
+            </div>
+            <!-- Card 5 -->
+            <div class="feature-card glass-panel reveal">
+                <div class="feature-icon-wrapper">
+                    <i class="bx bx-bell"></i>
+                </div>
+                <h3>AI Fraud Alerts</h3>
+                <p>Smart notifications delivered instantly through secure webhook alerts, email pushes, or mobile app prompts.</p>
+            </div>
+            <!-- Card 6 -->
+            <div class="feature-card glass-panel reveal">
+                <div class="feature-icon-wrapper">
+                    <i class="bx bx-grid-alt"></i>
+                </div>
+                <h3>Smart Dashboard</h3>
+                <p>Centralized platform monitoring operational metrics, False Positive rates, and automated dispute resolution logs.</p>
+            </div>
+            <!-- Card 7 -->
+            <div class="feature-card glass-panel reveal">
+                <div class="feature-icon-wrapper">
+                    <i class="bx bx-fingerprint"></i>
+                </div>
+                <h3>Biometric Integration</h3>
+                <p>Enforces dynamic step-up authentication using WebAuthn cryptography and device-native face/fingerprint scanners.</p>
+            </div>
+            <!-- Card 8 -->
+            <div class="feature-card glass-panel reveal">
+                <div class="feature-icon-wrapper">
+                    <i class="bx bx-rocket"></i>
+                </div>
+                <h3>Investor Insights</h3>
+                <p>Tracks commercial scaling, financial unit economics, market size TAM expansion, and quarterly growth curves.</p>
+            </div>
+        </div>
+    </section>
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="section" style="background: rgba(255, 255, 255, 0.01); border-top: 1px solid var(--card-border); border-bottom: 1px solid var(--card-border);">
+        <div class="section-header reveal">
+            <span class="section-tag">How It Works</span>
+            <h2 class="section-title">The TrustNova Interception Cycle</h2>
+            <p class="section-desc">Six automated layers of secure intelligence validating transactions from inception to settlement.</p>
+        </div>
+        
+        <div class="how-it-works-timeline">
+            <!-- Step 1 -->
+            <div class="timeline-step reveal-left">
+                <div class="timeline-badge">1</div>
+                <div class="timeline-content">
+                    <div class="timeline-card glass-panel">
+                        <h3>Step 1 – User Transaction Monitoring</h3>
+                        <p>A user initiates a digital transfer. TrustNova's edge gateways silently ingest metadata including IP headers, device fingerprints, and geolocation coordinates.</p>
+                    </div>
+                </div>
+            </div>
+            <!-- Step 2 -->
+            <div class="timeline-step reveal-right">
+                <div class="timeline-badge">2</div>
+                <div class="timeline-content">
+                    <div class="timeline-card glass-panel">
+                        <h3>Step 2 – Behavioral Pattern Analysis</h3>
+                        <p>The transaction is cross-referenced with the user's historical transaction behavior, looking for anomalous transaction values, velocity, or merchant categories.</p>
+                    </div>
+                </div>
+            </div>
+            <!-- Step 3 -->
+            <div class="timeline-step reveal-left">
+                <div class="timeline-badge">3</div>
+                <div class="timeline-content">
+                    <div class="timeline-card glass-panel">
+                        <h3>Step 3 – AI Risk Evaluation</h3>
+                        <p>Deep neural network models evaluate the combined metadata, scoring the transaction against international database threat patterns and fraud vector catalogs.</p>
+                    </div>
+                </div>
+            </div>
+            <!-- Step 4 -->
+            <div class="timeline-step reveal-right">
+                <div class="timeline-badge">4</div>
+                <div class="timeline-content">
+                    <div class="timeline-card glass-panel">
+                        <h3>Step 4 – Fraud Prediction</h3>
+                        <p>Using predictive clustering, the system anticipates potential chargebacks or account takeovers, determining risk likelihood in milliseconds.</p>
+                    </div>
+                </div>
+            </div>
+            <!-- Step 5 -->
+            <div class="timeline-step reveal-left">
+                <div class="timeline-badge">5</div>
+                <div class="timeline-content">
+                    <div class="timeline-card glass-panel">
+                        <h3>Step 5 – Instant Alert Generation</h3>
+                        <p>Transactions exceeding safety thresholds trigger immediate administrative webhooks and lock down the payment gateway, pending multi-factor review.</p>
+                    </div>
+                </div>
+            </div>
+            <!-- Step 6 -->
+            <div class="timeline-step reveal-right">
+                <div class="timeline-badge">6</div>
+                <div class="timeline-content">
+                    <div class="timeline-card glass-panel">
+                        <h3>Step 6 – Secure Transaction Approval</h3>
+                        <p>Once biometrics are verified or risk checks clear, tokenized clearing occurs safely. The transaction settles with absolute confidence.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Dashboard Preview Section -->
+    <section id="dashboard" class="section">
+        <div class="section-header reveal">
+            <span class="section-tag">Interactive Preview</span>
+            <h2 class="section-title">AI Operational Dashboard</h2>
+            <p class="section-desc">Real-time threat visualization and monitoring. View active alerts, network telemetry, and model performance metrics.</p>
+        </div>
+        
+        <div class="dashboard-preview">
+            <div class="dashboard-main">
+                <!-- Stats Row -->
+                <div class="dashboard-stats reveal">
+                    <div class="stat-box glass-panel">
+                        <h4>Threats Blocked</h4>
+                        <div class="stat-value"><span class="counter-val" data-target="2481902">0</span></div>
+                        <div style="font-size:0.75rem; color:var(--text-muted); margin-top:5px;"><i class="bx bxs-up-arrow" style="color:var(--accent)"></i> +14.2% this week</div>
+                    </div>
+                    <div class="stat-box glass-panel">
+                        <h4>AI Accuracy</h4>
+                        <div class="stat-value"><span class="counter-val" data-target="99.8">0</span>%</div>
+                        <div style="font-size:0.75rem; color:var(--text-muted); margin-top:5px;"><i class="bx bxs-right-arrow" style="color:var(--primary)"></i> Target threshold met</div>
+                    </div>
+                    <div class="stat-box glass-panel">
+                        <h4>Avg Risk Score</h4>
+                        <div class="stat-value"><span class="counter-val" data-target="14">0</span>.2</div>
+                        <div style="font-size:0.75rem; color:var(--text-muted); margin-top:5px;"><i class="bx bxs-down-arrow" style="color:#00ff66"></i> -2.4% reduction</div>
+                    </div>
+                </div>
+                
+                <!-- Main Chart panel -->
+                <div class="dashboard-charts glass-panel reveal">
+                    <h3><i class="bx bx-pulse text-neon"></i> Weekly Transaction Analysis</h3>
+                    <div class="chart-container">
+                        <canvas id="weeklyChart"></canvas>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Live Feed sidebar -->
+            <div class="glass-panel feed-panel reveal">
+                <h3><i class="bx bx-broadcast" style="color: var(--accent); animation: blink 1.5s infinite;"></i> Live Fraud Detection Feed</h3>
+                <div class="feed-container" id="live-feed-container">
+                    <!-- Live feed items are generated in app.js -->
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- AI Assistant Section -->
+    <section id="ai-assistant" class="section" style="background: rgba(255, 255, 255, 0.01); border-top: 1px solid var(--card-border); border-bottom: 1px solid var(--card-border);">
+        <div class="ai-section">
+            <div class="reveal">
+                <span class="section-tag">Neural Assistant</span>
+                <h2 class="section-title" style="margin-bottom: 1.5rem;">TrustNova AI Cybersecurity Copilot</h2>
+                <p style="color: var(--text-muted); margin-bottom: 1.8rem; line-height: 1.8;">
+                    Our embedded LLM-based security copilot explains real-time decisions, helps trace complex transaction patterns, and generates instant configuration code or threat-mitigation policy.
+                </p>
+                <div style="display: flex; flex-direction: column; gap: 1rem;">
+                    <div style="display: flex; gap: 0.8rem; align-items: center;">
+                        <i class="bx bx-check-circle" style="color: var(--primary); font-size: 1.4rem;"></i>
+                        <span style="font-weight: 500;">Dynamic Fraud Query Explanations</span>
+                    </div>
+                    <div style="display: flex; gap: 0.8rem; align-items: center;">
+                        <i class="bx bx-check-circle" style="color: var(--primary); font-size: 1.4rem;"></i>
+                        <span style="font-weight: 500;">Automated Security Policy Tuning</span>
+                    </div>
+                    <div style="display: flex; gap: 0.8rem; align-items: center;">
+                        <i class="bx bx-check-circle" style="color: var(--primary); font-size: 1.4rem;"></i>
+                        <span style="font-weight: 500;">Instant API Verification Code Generation</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="chat-widget glass-panel reveal">
+                <div class="chat-header">
+                    <div class="chat-bot-avatar">
+                        <i class="bx bx-bot" style="color: var(--bg-color); font-size: 1.25rem;"></i>
+                    </div>
+                    <div class="chat-bot-info">
+                        <h4>TrustNova Copilot</h4>
+                        <div class="chat-bot-status">Online</div>
+                    </div>
+                </div>
+                
+                <div class="chat-messages" id="chat-messages">
+                    <div class="chat-message bot">
+                        Hello, I am TrustNova AI. How can I assist with your transaction monitoring today?
+                    </div>
+                </div>
+                
+                <div class="chat-suggestions">
+                    <button class="suggest-btn" data-query="fraud">How is fraud detected?</button>
+                    <button class="suggest-btn" data-query="biometric">Step-up Auth rules?</button>
+                    <button class="suggest-btn" data-query="latency">What is the API speed?</button>
+                </div>
+                
+                <div class="chat-input-area">
+                    <input type="text" id="chat-input" placeholder="Ask about transaction risk scores, API usage...">
+                    <button class="chat-send-btn" id="chat-send-btn">
+                        <i class="bx bx-paper-plane"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Analytics Section -->
+    <section id="analytics" class="section">
+        <div class="section-header reveal">
+            <span class="section-tag">Deep Analytics</span>
+            <h2 class="section-title">Detection Performance Metrics</h2>
+            <p class="section-desc">Comparative research curves verifying our machine learning accuracy against industry standards.</p>
+        </div>
+        
+        <div class="analytics-grid">
+            <div class="analytics-card glass-panel reveal-left">
+                <h3><i class="bx bx-stats" style="color:var(--primary)"></i> AI Accuracy vs. Legacy Systems</h3>
+                <div class="chart-container">
+                    <canvas id="trendChart"></canvas>
+                </div>
+            </div>
+            
+            <div class="analytics-card glass-panel reveal-right">
+                <h3><i class="bx bx-pie-chart" style="color:var(--secondary)"></i> Global Risk Distribution</h3>
+                <div class="chart-container">
+                    <canvas id="riskChart"></canvas>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Investor Section -->
+    <section id="investor" class="section" style="background: rgba(255, 255, 255, 0.01); border-top: 1px solid var(--card-border); border-bottom: 1px solid var(--card-border);">
+        <div class="section-header reveal">
+            <span class="section-tag">For Investors</span>
+            <h2 class="section-title">Market Potential & growth</h2>
+            <p class="section-desc">Investing in the future of zero-trust financial banking security.</p>
+        </div>
+        
+        <div class="investor-grid">
+            <div class="reveal-left">
+                <h3 class="text-neon" style="font-family: var(--font-header); font-size: 1.5rem; margin-bottom: 1rem;">Scaling Secure FinTech</h3>
+                <p style="color: var(--text-muted); margin-bottom: 1.8rem; line-height: 1.8;">
+                    TrustNova is capturing a substantial share of the rapidly expanding $32B global fraud detection market. With API integrations scaling across major European and North American fintech sectors, we project robust 10x volumes inside 36 months.
+                </p>
+                <div class="investor-metrics">
+                    <div class="metric-panel glass-panel">
+                        <div class="metric-label">Market Size TAM</div>
+                        <div class="metric-val">$32B</div>
+                        <div class="metric-desc">Fintech Fraud Management</div>
+                    </div>
+                    <div class="metric-panel glass-panel">
+                        <div class="metric-label">Yearly Growth</div>
+                        <div class="metric-val">42%</div>
+                        <div class="metric-desc">Compound Annual Growth</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="investor-charts-grid reveal-right">
+                <div class="analytics-card glass-panel" style="grid-column: span 2;">
+                    <h3><i class="bx bx-trending-up" style="color:var(--secondary)"></i> 5-Year Revenue Projection</h3>
+                    <div class="chart-container">
+                        <canvas id="revenueChart"></canvas>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Team Section -->
+    <section id="team" class="section">
+        <div class="section-header reveal">
+            <span class="section-tag">Our Team</span>
+            <h2 class="section-title">The Minds Behind TrustNova</h2>
+            <p class="section-desc">Cybersecurity experts, neural scientists, and fintech leaders building the next generation of transaction trust.</p>
+        </div>
+        
+        <div class="team-grid">
+            <!-- Member 1 -->
+            <div class="team-card glass-panel reveal">
+                <div class="team-img-wrapper">
+                    <!-- SVG Avatar rather than broken external link -->
+                    <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#00f2fe" />
+                                <stop offset="100%" stop-color="#8a2be2" />
+                            </linearGradient>
+                        </defs>
+                        <circle cx="50" cy="50" r="50" fill="url(#grad1)" opacity="0.15"/>
+                        <circle cx="50" cy="40" r="18" fill="url(#grad1)"/>
+                        <path d="M22 80 C 22 62, 78 62, 78 80" fill="url(#grad1)"/>
+                    </svg>
+                </div>
+                <h3>Dr. Elena Rostova</h3>
+                <div class="team-role">CEO & Founder</div>
+                <p style="color:var(--text-muted); font-size:0.85rem;">Former Principal of AI Security at Swedbank. PhD in Computational Mathematics.</p>
+                <div class="team-socials">
+                    <a href="#" class="social-link" aria-label="LinkedIn"><i class="bx bxl-linkedin"></i></a>
+                    <a href="#" class="social-link" aria-label="Twitter"><i class="bx bxl-twitter"></i></a>
+                </div>
+            </div>
+            
+            <!-- Member 2 -->
+            <div class="team-card glass-panel reveal">
+                <div class="team-img-wrapper">
+                    <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="grad2" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#8a2be2" />
+                                <stop offset="100%" stop-color="#ff2a5f" />
+                            </linearGradient>
+                        </defs>
+                        <circle cx="50" cy="50" r="50" fill="url(#grad2)" opacity="0.15"/>
+                        <circle cx="50" cy="40" r="18" fill="url(#grad2)"/>
+                        <path d="M22 80 C 22 62, 78 62, 78 80" fill="url(#grad2)"/>
+                    </svg>
+                </div>
+                <h3>Marcus Vance</h3>
+                <div class="team-role">Chief AI Architect</div>
+                <p style="color:var(--text-muted); font-size:0.85rem;">Ex-Lead DeepMind Security Architect. Developed adaptive graph neural networks.</p>
+                <div class="team-socials">
+                    <a href="#" class="social-link" aria-label="LinkedIn"><i class="bx bxl-linkedin"></i></a>
+                    <a href="#" class="social-link" aria-label="Twitter"><i class="bx bxl-twitter"></i></a>
+                </div>
+            </div>
+            
+            <!-- Member 3 -->
+            <div class="team-card glass-panel reveal">
+                <div class="team-img-wrapper">
+                    <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="grad3" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#00f2fe" />
+                                <stop offset="100%" stop-color="#ff2a5f" />
+                            </linearGradient>
+                        </defs>
+                        <circle cx="50" cy="50" r="50" fill="url(#grad3)" opacity="0.15"/>
+                        <circle cx="50" cy="40" r="18" fill="url(#grad3)"/>
+                        <path d="M22 80 C 22 62, 78 62, 78 80" fill="url(#grad3)"/>
+                    </svg>
+                </div>
+                <h3>Sarah Jenkins</h3>
+                <div class="team-role">VP of Product</div>
+                <p style="color:var(--text-muted); font-size:0.85rem;">12+ years heading fintech product suites. Led payment security at Stripe.</p>
+                <div class="team-socials">
+                    <a href="#" class="social-link" aria-label="LinkedIn"><i class="bx bxl-linkedin"></i></a>
+                    <a href="#" class="social-link" aria-label="Twitter"><i class="bx bxl-twitter"></i></a>
+                </div>
+            </div>
+            
+            <!-- Member 4 -->
+            <div class="team-card glass-panel reveal">
+                <div class="team-img-wrapper">
+                    <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="50" cy="50" r="50" fill="url(#grad1)" opacity="0.15"/>
+                        <circle cx="50" cy="40" r="18" fill="url(#grad1)"/>
+                        <path d="M22 80 C 22 62, 78 62, 78 80" fill="url(#grad1)"/>
+                    </svg>
+                </div>
+                <h3>Devon Cross</h3>
+                <div class="team-role">Head of Cyber Sec</div>
+                <p style="color:var(--text-muted); font-size:0.85rem;">Certified Ethical Hacker, ex-military intelligence cybersecurity analyst.</p>
+                <div class="team-socials">
+                    <a href="#" class="social-link" aria-label="LinkedIn"><i class="bx bxl-linkedin"></i></a>
+                    <a href="#" class="social-link" aria-label="Twitter"><i class="bx bxl-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Contact Section -->
+    <section id="contact" class="section" style="border-top: 1px solid var(--card-border);">
+        <div class="section-header reveal">
+            <span class="section-tag">Get In Touch</span>
+            <h2 class="section-title">Initiate Secure Channel</h2>
+            <p class="section-desc">Speak with our platform security leads to explore pilots, banking sandbox APIs, or custom integrations.</p>
+        </div>
+        
+        <div class="contact-container">
+            <div class="contact-info reveal-left">
+                <div class="info-item">
+                    <div class="info-icon">
+                        <i class="bx bx-buildings"></i>
+                    </div>
+                    <div class="info-details">
+                        <h4>Headquarters</h4>
+                        <p>One FinTech Square, Suite 400<br>London, EC2M 3XD</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon">
+                        <i class="bx bx-mail-send"></i>
+                    </div>
+                    <div class="info-details">
+                        <h4>Secured Email</h4>
+                        <p>security@trustnova.ai<br>investors@trustnova.ai</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon">
+                        <i class="bx bx-phone-call"></i>
+                    </div>
+                    <div class="info-details">
+                        <h4>Global Operations</h4>
+                        <p>+44 20 7946 0820</p>
+                    </div>
+                </div>
+            </div>
+            
+            <form class="contact-form glass-panel reveal-right" action="#" method="POST" onsubmit="event.preventDefault(); alert('Security channel opened. We will respond within 1 hour.');">
+                <div class="form-group">
+                    <input type="text" class="form-control" placeholder="Name" required id="contact-name">
+                </div>
+                <div class="form-group">
+                    <input type="email" class="form-control" placeholder="Email Address" required id="contact-email">
+                </div>
+                <div class="form-group">
+                    <textarea class="form-control" placeholder="Describe your fintech architecture or request sandbox API keys..." required id="contact-message"></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary" style="align-self: flex-start;">Send Secured Message <i class="bx bx-send" style="margin-left:8px;"></i></button>
+            </form>
+        </div>
+    </section>
+    <!-- Footer -->
+    <footer>
+        <div class="footer-top">
+            <div class="footer-brand">
+                <a href="#" class="logo">
+                    <div class="logo-icon"></div>
+                    <div class="logo-text">Trust<span>Nova</span></div>
+                </a>
+                <p>Advanced machine learning, automated compliance, and real-time transaction protection engines scaling security for modern fintech networks.</p>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Platform</h4>
+                <ul>
+                    <li><a href="#features">API Features</a></li>
+                    <li><a href="#dashboard">Live Threat Feed</a></li>
+                    <li><a href="#analytics">ML Metrics</a></li>
+                    <li><a href="#ai-assistant">Security Copilot</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Corporate</h4>
+                <ul>
+                    <li><a href="#investor">Investor Pitch</a></li>
+                    <li><a href="#team">Our Founders</a></li>
+                    <li><a href="#contact">Contact Pilots</a></li>
+                    <li><a href="#">Security Portal</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Connect</h4>
+                <div class="team-socials" style="justify-content: flex-start;">
+                    <a href="#" class="social-link" aria-label="LinkedIn"><i class="bx bxl-linkedin"></i></a>
+                    <a href="#" class="social-link" aria-label="Twitter"><i class="bx bxl-twitter"></i></a>
+                    <a href="#" class="social-link" aria-label="Github"><i class="bx bxl-github"></i></a>
+                    <a href="#" class="social-link" aria-label="Discord"><i class="bx bxl-discord-alt"></i></a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div>&copy; 2026 TrustNova Inc. All rights secured.</div>
+            <div class="footer-bottom-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms & Conditions</a>
+                <a href="#">SLA Agreement</a>
+            </div>
+        </div>
+    </footer>
+    <!-- Load Chart.js from CDN for Dashboard/Analytics Graphics -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
